@@ -1,0 +1,6 @@
+print("5 FACTS ABOUT FLOWERS")
+print("1. There are different flowers relating to each expression")
+print("2. Moon Flowers only open up at night")
+print("3. Young Sunflowers face the direction of the sun")
+print("4. Roses are actually related to apples, plums, and more friuts")
+print("5. Many flowers have helped humans fight bacterial diseases")
